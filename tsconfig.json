@@ -1,41 +1,38 @@
 {
   "compilerOptions": {
     "outDir": "./dist",
-
     "module": "esnext",
     "moduleResolution": "bundler",
     "target": "ES2023",
-
+    "incremental": false,
+    "ignoreDeprecations": "6.0",
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": [
+        "./src/*"
+      ]
     },
-
-    "types": ["node"],
-
+    "types": [
+      "node"
+    ],
     "sourceMap": true,
     "declaration": true,
     "declarationMap": true,
-
     "strict": true,
-
     "noImplicitReturns": true,
     "noImplicitOverride": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
-
     "allowSyntheticDefaultImports": true,
     "esModuleInterop": true,
-
-    "incremental": true,
-
     "verbatimModuleSyntax": true,
     "isolatedModules": true,
     "moduleDetection": "force",
-
     "skipLibCheck": true
   },
-  "include": ["src/**/*.ts","prisma.config.ts"]
+  "include": [
+    "src/**/*.ts",
+    "prisma.config.ts"
+  ]
 }
